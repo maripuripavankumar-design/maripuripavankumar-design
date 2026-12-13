@@ -97,6 +97,32 @@
 
 ---
 
+## 🏗️ Architecture
+
+End-to-end flow from code commit to AKS, with Terraform provisioning, image pulls from ACR, and logging to Log Analytics.
+
+```mermaid
+flowchart LR
+  Dev[Developer] -->|git push| GH[GitHub repo]
+  GH -->|CI| GA[GitHub Actions<br/>terraform validate]
+  GH -->|trigger| ADO[Azure DevOps pipeline<br/>validate, plan, apply]
+  ADO -->|terraform apply| AKS
+  subgraph Azure[Azure subscription]
+    subgraph RG[Resource group]
+      subgraph VNet[VNet 10.0.0.0/16]
+        AKS[AKS cluster<br/>autoscaler, Azure RBAC]
+      end
+      ACR[Container registry]
+      LAW[Log Analytics]
+    end
+  end
+  ACR -->|AcrPull| AKS
+  AKS -->|logs and metrics| LAW
+  Helm[Helm chart demo-app<br/>Deployment, Service, HPA] -->|helm upgrade| AKS
+```
+
+---
+
 ## 🏆 Key Achievements
 
 - ✅ **99.9% availability** maintained for AKS workloads
