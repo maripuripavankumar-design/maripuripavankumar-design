@@ -152,7 +152,7 @@ Coming soon
 
 ## 🤝 Let's Connect
 
-- 💼 **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_PROFILE](https://www.linkedin.com/in/YOUR_LINKEDIN_PROFILE)
+- 💼 **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_PROFILE](https://www.linkedin.com/in/pavan-kumar-maripuri-072462306/)
 - 📧 **Email:** [maripuripavankumar@gmail.com](mailto:maripuripavankumar@gmail.com)
 
 I'm always open to discussing cloud automation, DevOps practices, and reliable Kubernetes platforms. Thanks for stopping by!
