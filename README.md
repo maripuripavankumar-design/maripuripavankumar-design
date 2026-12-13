@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Hi+there,+I'm+Pavan+Kumar+%F0%9F%91%8B;Azure+DevOps+Engineer+%7C+CI%2FCD+%7C+Kubernetes+%7C+Terraform" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=1000&lines=Hi+there,+I'm+Pavan+Kumar+%F0%9F%91%8B;Azure+DevOps+Engineer+%7C+CI%2FCD+%7C+Kubernetes+%7C+Terraform" alt="Typing SVG" />
 
 **Azure DevOps Engineer | CI/CD | Kubernetes | Terraform**
 
@@ -85,6 +85,9 @@
 | **🛒 Retail E-Commerce CI/CD Automation on AKS** | Azure DevOps YAML pipelines, Docker images pushed to ACR, Helm-based microservice deployment, Blue-Green and Rolling strategies, Terraform-provisioned AKS, HPA scaling, Azure Monitor and Application Insights |
 | **🏗️ Enterprise Cloud Infrastructure Automation (Terraform)** | Reusable Terraform modules, remote state in Azure Storage, Dev / UAT / Prod environments, secure VNets with NSGs and Private Endpoints, RBAC and governance standards |
 | **🩺 Production Support for AKS Retail Platform** | P1/P2 incident handling and RCA, Kubernetes troubleshooting, monitoring with Log Analytics and kubectl, HPA and cluster scaling tuning, hotfix and rollback management, runbooks |
+| **🌐 Secure Azure Landing Zone (Hub-Spoke)** | Hub-spoke VNets, Azure Firewall egress control, NSGs and route tables, Load Balancer ingress, Key Vault-backed secrets, Terraform and Bicep modules |
+| **🔁 Reusable Multi-Platform CI/CD Templates** | Shared pipeline templates across Azure DevOps, GitHub Actions, Jenkins, and GitLab CI; SonarQube quality gates; artifact publishing to JFrog Artifactory and Nexus |
+| **📊 AKS Observability Stack** | Prometheus and Grafana dashboards alongside Azure Monitor, Log Analytics, and Application Insights; alert rules and runbooks for on-call response |
 
 **📌 Pinned Public Repositories**
 
@@ -110,16 +113,6 @@
 <img height="180" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maripuripavankumar-design&layout=compact&theme=tokyonight&hide_border=true" />
 
 <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=maripuripavankumar-design&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🟩 Contribution Graph
-
-<div align="center">
-
-<img alt="Snake animation" src="https://raw.githubusercontent.com/maripuripavankumar-design/maripuripavankumar-design/output/github-contribution-grid-snake-dark.svg" />
 
 </div>
 
